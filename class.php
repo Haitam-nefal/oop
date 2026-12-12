@@ -23,4 +23,7 @@ class Fruit
 
 $firstFruit = new Fruit();
 $firstFruit->set_details("Apple", "Red");
-$firstFruit->get_details() ;
+$firstFruit->get_details();
+
+
+var_dump($firstFruit instanceof Fruit);
